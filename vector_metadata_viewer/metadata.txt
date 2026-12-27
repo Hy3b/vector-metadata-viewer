@@ -1,0 +1,18 @@
+[general]
+name=Vector Metadata Viewer
+qgisMinimumVersion=3.16
+qgisMaximumVersion=4.99
+supportsQt6=True
+version=1.0.0
+author=GIS Developer
+email=developer@example.com
+description=Đọc, chọn lọc và hiển thị metadata của các lớp dữ liệu vector trong QGIS project đang mở.
+about=Plugin hỗ trợ chọn các lớp vector từ QGIS project đang mở (ví dụ BanDoLuoiDienBacNinh.qgz), chọn các thuộc tính metadata cần xem (tên lớp, kiểu hình học, hệ tọa độ, số đối tượng, danh sách trường thuộc tính, phạm vi không gian, nguồn dữ liệu, bảng mã, metadata QGIS), hiển thị trực quan dạng Bảng/Chi tiết HTML/JSON và xuất ra CSV/JSON/HTML.
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
+tags=vector,metadata,layers,crs,fields,geometry,inspect
+tracker=https://github.com/Hy3b/vector-metadata-viewer/issues
+repository=https://github.com/Hy3b/vector-metadata-viewer
+homepage=https://github.com/Hy3b/vector-metadata-viewer
